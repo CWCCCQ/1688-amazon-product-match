@@ -1,0 +1,1 @@
+"""COSMO intent utilities."""

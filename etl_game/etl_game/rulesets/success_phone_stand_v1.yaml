@@ -1,0 +1,9 @@
+min_margin: 0.25
+max_weight_kg: 0.6
+evidence_quality_min: 0.4
+required_attrs:
+  - key: "是否带电"
+    value: "否"
+notes:
+  - "Phone stands should avoid batteries/electrical components for compliance simplicity."
+  - "Prefer lightweight SKUs to keep FBA fees low."
